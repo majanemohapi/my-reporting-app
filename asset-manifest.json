@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/my-reporting-app/static/css/main.126a559e.css",
+    "main.js": "/my-reporting-app/static/js/main.3196d22b.js",
+    "index.html": "/my-reporting-app/index.html",
+    "main.126a559e.css.map": "/my-reporting-app/static/css/main.126a559e.css.map",
+    "main.3196d22b.js.map": "/my-reporting-app/static/js/main.3196d22b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.126a559e.css",
+    "static/js/main.3196d22b.js"
+  ]
+}
